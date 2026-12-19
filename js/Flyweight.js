@@ -8,7 +8,9 @@ class TreeType {
 
     display(x, y) {
         // Mostramos el árbol en las coordenadas dadas
-        console.log(`Mostrando ${this.name} de color ${this.color} en (${x}, ${y})`);
+        console.log(
+            `Mostrando ${this.name} de color ${this.color} en (${x}, ${y})`,
+        );
     }
 }
 
@@ -45,10 +47,22 @@ class Tree {
 const factory = new TreeFactory();
 
 // Creación de varios árboles reutilizando el mismo tipo
-const tree1 = new Tree(10, 20, factory.getTreeType("Roble", "Verde", "Textura1"));
-const tree2 = new Tree(30, 40, factory.getTreeType("Roble", "Verde", "Textura1"));
-const tree3 = new Tree(50, 60, factory.getTreeType("Pino", "Verde Oscuro", "Textura2"));
+const tree1 = new Tree(
+    10,
+    20,
+    factory.getTreeType("Roble", "Verde", "Textura1"),
+);
+const tree2 = new Tree(
+    30,
+    40,
+    factory.getTreeType("Roble", "Verde", "Textura1"),
+);
+const tree3 = new Tree(
+    50,
+    60,
+    factory.getTreeType("Pino", "Verde Oscuro", "Textura2"),
+);
 
-tree1.display(); 
-tree2.display(); 
+tree1.display();
+tree2.display();
 tree3.display();
